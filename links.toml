@@ -65,6 +65,12 @@ description = "Sphinx extension for automatic generation of an example gallery."
 tags = ["example", "extension"]
 
 [[links]]
+name = "sphinx-glossary-popovers"
+link = "https://github.com/C-Kapsalis/sphinx-glossary-popovers"
+description = "Shows glossary definitions as popovers on the first mention of each term."
+tags = ["extension", "utility"]
+
+[[links]]
 name = "sphinx-git"
 link = "https://github.com/OddBloke/sphinx-git"
 description = "git Changelog for Sphinx."
